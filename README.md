@@ -53,4 +53,4 @@ hors seuils (anti fausses alarmes). Le niveau 3 est confirmé immédiatement.
 Voir le dossier exemples/ et les captures dans images/.
 
 ## Auteur
-Prénom Nom - ENSI, 1ère année ingénierie informatique
+Mohamed Amine Ben Salah / Mohamed Amine Chaari - ENSI / 1ère année ingénierie informatique
