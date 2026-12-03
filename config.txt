@@ -1,0 +1,7 @@
+seuil_min=18
+seuil_max=28
+intervalle=2
+mode=1
+port=COM5
+nb_consec=3
+fenetre=5

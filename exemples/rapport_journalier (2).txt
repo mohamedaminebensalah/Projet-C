@@ -1,0 +1,9 @@
+=== Rapport du 2026-11-28 ===
+Mesures valides : 70 (invalides ignorees : 0)
+Temperature moy. : 28.2 C
+Temperature min. : 21.9 C
+Temperature max. : 33.8 C
+Alertes niveau 1 : 19
+Alertes niveau 2 : 9
+Alertes niveau 3 : 3
+Duree en alerte : 31 s

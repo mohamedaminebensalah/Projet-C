@@ -1,0 +1,19 @@
+=== Rapport du 2026-12-03 ===
+Mesures valides : 8 (invalides ignorees : 0)
+Temperature moy. : 17.1 C
+Temperature min. : 17.1 C
+Temperature max. : 17.1 C
+Alertes niveau 1 : 6
+Alertes niveau 2 : 0
+Alertes niveau 3 : 0
+Duree en alerte : 12 s
+Moyenne glissante (5 dernieres mesures) : 17.1 C
+Tendance recente : stable
+Evenements d'alerte enregistres : 6
+Premier evenement : 2026-12-03 21:07:13 | 17.1 C | niveau 1
+Derniers evenements (du plus recent au plus ancien, 5 maximum) :
+  2026-12-03 21:07:23 | 17.1 C | niveau 1
+  2026-12-03 21:07:21 | 17.1 C | niveau 1
+  2026-12-03 21:07:19 | 17.1 C | niveau 1
+  2026-12-03 21:07:17 | 17.1 C | niveau 1
+  2026-12-03 21:07:15 | 17.1 C | niveau 1
