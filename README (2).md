@@ -15,7 +15,7 @@ ESP32, capteur DHT11, câbles dupont, câble USB.
 
 Câblage : DHT11 VCC -> 3V3, DHT11 GND -> GND, DHT11 DATA -> GPIO 4
 
-![Câblage](images/cablage.jpg)
+![Câblage](https://raw.githubusercontent.com/mohamedaminebensalah/Projet-C/main/images/cablage.jpg)
 
 ## Architecture
 DHT11 -> ESP32 -> liaison série USB (115200 bauds) -> programme C (PC)
@@ -53,4 +53,4 @@ hors seuils (anti fausses alarmes). Le niveau 3 est confirmé immédiatement.
 Voir le dossier exemples/ et les captures dans images/.
 
 ## Auteur
-Prénom Nom - ENSI, 1ère année ingénierie informatique
+Mohamed Amine Ben Salah / Mohamed Amine Chaari - ENSI / 1ère année ingénierie informatique
